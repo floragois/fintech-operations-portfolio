@@ -20,6 +20,13 @@ I joined while the Brazil support function was being built. I created a searchab
 ### Bitso — first Fraud Operations analyst for Brazil
 I began in KYC and moved into fraud operations as the local function was established. My work included manual profile and document review, transaction and device-pattern review, account actions when warranted, and escalation of complex cases. In KYC, I reviewed 60+ profiles a day; in fraud operations, I investigated about 30 cases a day. I was an early local team member, not a company founder.
 
+## Tools & evidence sources
+- **Used in my work:** Zendesk for customer tickets, macros, FAQ, classifications, and follow-up; Confluence for internal documentation and process references.
+- **For the proposed ATO case:** Amplitude can help inspect product-event sequences, but it is only one signal. Pair it with approved authentication/session and MFA audit logs, transaction authorization records, beneficiary changes, ledger/provider state, and incident or release logs. Do not use analytics alone to label fraud or blame a customer.
+- **Illustrative workflow tooling:** Slack for cross-functional escalation and Jira for trackable follow-up are examples for a demo; I am not claiming those as tools used in the cited Bitso/Higlobe cases.
+
+
+
 ## Project 1 — Crypto Scam Triage & Customer Protection
 **Proposed training and workflow based on my fraud-operations experience; fictional scenario.** A customer reports a Telegram contact who persuaded them to send crypto to a wallet or connect to a fake investment site.
 
