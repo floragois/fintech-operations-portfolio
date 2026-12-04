@@ -50,11 +50,11 @@ Escalate immediately when the actual incident policy requires it. A VIP label do
 
 **Acknowledgment**
 
-> Thanks for flagging this. I understand this payment status is important to your treasury workflow. I’m coordinating a status check with our Payments Operations team and will keep this thread as the source of updates. I’ll send you the next update at the time we agreed, even if the review is still in progress.
+> Thanks for flagging this. I understand this payment status is important to your treasury workflow. I’m coordinating a status check with Payments Operations and will keep this thread as the source of updates. I’ll send you the next update at the agreed update time, even if the review is still in progress.
 
 **Executive update**
 
-> Here is the verified status as of our latest check: the payment is still processing, and we have not confirmed beneficiary credit. Payments Operations is checking the provider record against our ledger. I’ll update you again at the agreed time or sooner if the status changes. I don’t want to characterize the transfer as complete until the responsible team confirms it.
+> Here is the verified status as of the latest check: the payment is still processing, and beneficiary credit has not been confirmed. Payments Operations is checking the provider record against the platform ledger. I’ll update you again at the agreed time or sooner if the status changes. I don’t want to characterize the transfer as complete until the responsible team confirms it.
 
 **Resolution and close-the-loop**
 

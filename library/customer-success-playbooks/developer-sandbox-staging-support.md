@@ -55,11 +55,11 @@ A fictional developer reports that a webhook never arrived after a test transfer
 
 **Credential exposure**
 
-> It looks like the log may contain a credential. I’m not going to repeat or use it. Please remove the credential from any shared message or attachment if your support portal allows it, and follow your team’s credential-rotation process. I’ve routed the exposure through the appropriate security path and will keep troubleshooting paused until we confirm the credential is safe.
+> It looks like the log may contain a credential. I’m not going to repeat or use it. Please remove the credential from any shared message or attachment if your support portal allows it, and follow your team’s credential-rotation process. I’ve routed the exposure through the appropriate security path and will keep troubleshooting paused until the security owner confirms the credential is safe.
 
 **Webhook investigation**
 
-> I can see why the missing event is blocking your test. Please share the event ID, approximate delivery time, staging endpoint, and the redacted HTTP response from your receiver. I’ll compare those details with the test event record and confirm whether the next action belongs to your receiver configuration or our technical team.
+> I can see why the missing event is blocking your test. Please share the event ID, approximate delivery time, staging endpoint, and the redacted HTTP response from your receiver. I’ll compare those details with the test event record and confirm whether the next action belongs to your receiver configuration or the technical team.
 
 **Production-readiness handoff**
 
