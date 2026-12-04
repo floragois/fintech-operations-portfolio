@@ -60,7 +60,7 @@ A fictional client submits two requests: one asks where to find a monthly accoun
 
 **Routine status request**
 
-> I checked the latest available status, and the request is still in progress. I’ve routed it to the team that owns the next check. I’ll update you by the time we agreed, even if the review has not finished yet.
+> I checked the latest available status, and the request is still in progress. I’ve routed it to the team that owns the next check. I’ll update you by the agreed update time, even if the review has not finished yet.
 
 **Urgent security report**
 
