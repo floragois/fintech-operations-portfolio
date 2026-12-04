@@ -93,13 +93,7 @@ Prioritize the events where the ICP attends, not the event with the largest head
 
 Do not set a target from invented conversion rates. Start with a baseline from prior events or the first 1–2 events, then agree a realistic target with leadership.
 
-## Fit to Flora's background
 
-- Use cross-border payment and institutional account experience to open conversations with fintechs and financial institutions.
-- Use English, Portuguese and Spanish to support discovery across US and LATAM accounts and partner ecosystems.
-- Use the documented LATAM P2P history — 334% quarterly target attainment and 40+ merchant/partner relationships — as evidence of execution, while keeping any new event pipeline separate from that historical result.
-- Use account-management discipline from 110+ institutional/HNW relationships and 30+ onboarding cases to ensure the conference handoff is operationally complete.
-- Use the Higlobe/Bitso early-team experience to ask practical questions about onboarding, payment exceptions, support readiness, fraud handoffs and customer education.
 
 ## Source and accuracy note
 
