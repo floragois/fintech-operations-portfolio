@@ -1,15 +1,17 @@
 # Fintech Operations & GTM Portfolio
 
-A reviewer-facing portfolio of practical workflows across customer success operations, payments, digital assets, compliance operations, and LATAM growth. The examples show how I frame customer problems, gather evidence, document decisions, route work, communicate updates, and measure outcomes.
+A reviewer-facing portfolio of practical workflows across customer success operations, payments, digital assets, fraud operations, API support, and LATAM business development. Historical work and metrics are separated from fictionalized case studies and proposed tools.
 
 ## Start here
-- [CS Operations, Fraud Operations & API Support Portfolio](projects/CSOps-API-Support-Portfolio.md): founding-stage customer support and fraud experience; scam and account-takeover frameworks; Zendesk FAQ, macros, classifications, and compliance escalations; API and payment exception workflows; AI copilot design; prompt library; metrics.
-- [Project case studies](projects/README.md): all case studies, with notes on evidence and fictionalized examples.
-- [LeafLink dispensary financial operations case](projects/LeafLink-Dispensary-Financial-Operations-Case.md): fictionalized customer-discovery and escalation scenario prepared for a conversation.
-- [Operations library index](library/README.md): CS Operations, CSM/Account Management, Web3 BD, and KYC/Fraud.
+- [Customer, Fraud & Payments Operations Scenario Playbooks](projects/CSOps-Scenario-Playbook-Library.md): 17 synthetic scenarios tied to verified experience in crypto fraud, cross-border payments, Zendesk, compliance handoffs, institutional accounts, LATAM P2P, and API support.
+- [CS Operations, Fraud Operations & API Support Portfolio](projects/CSOps-API-Support-Portfolio.md): Bitso/Higlobe early-team experience, scam and ATO analysis, Zendesk FAQ/macros/taxonomy, API support, human-reviewed AI copilot, prompts, and metrics.
+- [2027 Crypto & Global Fintech Events — BDM Prospecting Calendar](projects/BDM-2027-Crypto-Fintech-Events.md): organizer-confirmed dates, event selection, prospecting, discovery, CRM follow-up, and pipeline measures.
+- [Project case studies](projects/README.md): complete case-study index.
+- [Operations Playbook Library](library/README.md): CS Ops, CSM/account management, BDM, KYC/fraud, and macros.
+- [Dispensary Payment Operations case](projects/Dispensary-Payment-Operations-Case.md): a proposed response to a business owner's reported operational concerns.
 
 ## Evidence and privacy
-The portfolio distinguishes historical experience from proposed workflows and synthetic scenarios. “Founding-stage” describes my early support-operations role; I was not a company founder. Historical career metrics are anonymized. Proposed workflows and measures are labeled as examples or planning measures, not achieved results. No bank-contact data, emails, phone numbers, customer identifiers, or confidential source documents are published.
+The portfolio labels historical experience separately from fictional scenarios and proposed workflows. “Founding-stage” refers to my early operator roles; I was not a company founder. Historical metrics are anonymized. No real customer, bank, partner contact, transaction identifier, private email, or confidential source document is published. Slack/Jira and Amplitude appear only as proposed/demo tooling unless specifically identified as historical.
 
 ## Languages
 Portuguese (native) · English (fluent) · Spanish (fluent/C1)
