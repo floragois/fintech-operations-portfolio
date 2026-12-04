@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Synthetic FraudOps case-triage workbench prototype for crypto support operations.">
+  <title>Crypto FraudOps Triage Workbench</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark">F</span><div><strong>FraudOps Desk</strong><small>Crypto incident triage</small></div></div>
+    <div class="topbar-right"><span class="demo-tag">SYNTHETIC DEMO</span><span class="avatar" aria-label="Reviewer profile">FG</span></div>
+  </header>
+  <main class="page-shell">
+    <section class="page-heading">
+      <div><p class="eyebrow">CUSTOMER OPERATIONS / RISK REVIEW</p><h1>Case triage workbench</h1><p class="subheading">Organize the evidence, route the review, and keep the customer informed.</p></div>
+      <div class="queue-select"><label for="queue-select">Queue</label><select id="queue-select"><option>Crypto support · All cases</option></select></div>
+    </section>
+    <div class="fiction-banner"><strong>Portfolio prototype</strong><span>All scenarios, names, and numbers in this demo are fictional and for illustration only. Suggestions require human review.</span></div>
+    <section class="metrics-grid" aria-label="Synthetic queue metrics">
+      <article class="metric-card"><span>Open cases</span><strong>03</strong><small>synthetic queue</small></article>
+      <article class="metric-card"><span>Needs urgent review</span><strong>01</strong><small>rule signal · verify first</small></article>
+      <article class="metric-card"><span>Evidence complete</span><strong id="complete-count">00 / 03</strong><small>selected case checklist</small></article>
+      <article class="metric-card"><span>Human decision required</span><strong>100%</strong><small>no automatic actions</small></article>
+    </section>
+    <div class="workspace-grid">
+      <aside class="panel case-panel">
+        <div class="panel-heading"><div><h2>Case queue</h2><p>Sorted by customer impact</p></div><button class="icon-button" type="button" aria-label="Filter cases">☷</button></div>
+        <div class="case-list" id="case-list" role="list"></div>
+        <div class="queue-note"><span class="status-dot"></span><span>Queue status is simulated. No live customer system is connected.</span></div>
+      </aside>
+      <section class="case-detail" aria-live="polite">
+        <article class="panel detail-panel">
+          <div class="detail-topline"><div><span class="case-id" id="case-id"></span><span class="status-pill" id="case-status"></span></div><button class="text-button" type="button" id="copy-case">Copy case summary</button></div>
+          <h2 id="case-title"></h2><p class="case-summary" id="case-summary"></p>
+          <div class="case-meta" id="case-meta"></div>
+          <div class="section-rule"></div>
+          <div class="section-title-row"><div><h3>Evidence to confirm</h3><p>Check facts before acting on a signal.</p></div><span class="review-tag">REVIEWER CHECKLIST</span></div>
+          <div class="evidence-list" id="evidence-list"></div>
+          <div class="section-rule"></div>
+          <div class="section-title-row"><div><h3>Triage suggestion</h3><p>Rules-based example · not a finding</p></div><span class="human-tag">HUMAN REVIEW</span></div>
+          <div class="recommendation-box"><div class="recommendation-icon">↗</div><div><strong id="recommendation-title"></strong><p id="recommendation-text"></p><div class="owner-line"><span>Suggested owner</span><b id="recommendation-owner"></b></div></div></div>
+          <div class="action-list" id="action-list"></div>
+          <div class="section-rule"></div>
+          <div class="section-title-row"><div><h3>Customer response draft</h3><p>Template only · not sent</p></div><button class="text-button" type="button" id="copy-reply">Copy draft</button></div>
+          <blockquote class="reply-draft" id="reply-draft"></blockquote>
+        </article>
+      </section>
+    </div>
+    <section class="panel timeline-panel"><div class="panel-heading"><div><h2>Case timeline</h2><p>Illustrative audit trail for the selected case</p></div><span class="review-tag">LOCAL DEMO STATE</span></div><ol class="timeline" id="timeline"></ol></section>
+    <footer class="footnote"><strong>Scope:</strong> This is an educational, local-only workflow prototype. It does not use AI, query chain data, inspect accounts, freeze assets, file reports, or contact customers. Any real-world workflow requires authorized policy, compliance, security, and legal review.</footer>
+  </main>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
