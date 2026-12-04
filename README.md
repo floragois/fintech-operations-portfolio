@@ -1,17 +1,21 @@
-# Fintech Operations & GTM Portfolio
+# Fintech, Crypto & Customer Success Operations Portfolio
 
-A reviewer-facing portfolio of practical workflows across customer success operations, payments, digital assets, fraud operations, API support, and LATAM business development. Historical work and metrics are separated from fictionalized case studies and proposed tools.
+A focused, reviewer-facing portfolio of practical work in **CS Ops, crypto and digital-asset support, API operations, fraud/KYC triage, and institutional client workflows**. Historical experience is separated from fictional scenarios and prototype concepts.
 
 ## Start here
-- [Customer, Fraud & Payments Operations Scenario Playbooks](projects/CSOps-Scenario-Playbook-Library.md): 17 synthetic scenarios tied to verified experience in crypto fraud, cross-border payments, Zendesk, compliance handoffs, institutional accounts, LATAM P2P, and API support.
-- [CS Operations, Fraud Operations & API Support Portfolio](projects/CSOps-API-Support-Portfolio.md): Bitso/Higlobe early-team experience, scam and ATO analysis, Zendesk FAQ/macros/taxonomy, API support, human-reviewed AI copilot, prompts, and metrics.
-- [2027 Crypto & Global Fintech Events — BDM Prospecting Calendar](projects/BDM-2027-Crypto-Fintech-Events.md): organizer-confirmed dates, event selection, prospecting, discovery, CRM follow-up, and pipeline measures.
-- [Project case studies](projects/README.md): complete case-study index.
-- [Operations Playbook Library](library/README.md): CS Ops, CSM/account management, BDM, KYC/fraud, and macros.
-- [Dispensary Payment Operations case](projects/Dispensary-Payment-Operations-Case.md): a proposed response to a business owner's reported operational concerns.
+
+1. [Crypto FraudOps Triage Workbench](projects/crypto-fraudops-triage-workbench/README.md) — interactive synthetic case queue for account takeover, social-engineering scams, and transfer-status inquiries. Rule-based guidance; human review required.
+2. [Customer, Fraud & Payments Operations Scenario Playbooks](projects/CSOps-Scenario-Playbook-Library.md) — fictional, practical workflows based on common crypto and payments support situations.
+3. [CS Operations, Fraud Operations & API Support Portfolio](projects/CSOps-API-Support-Portfolio.md) — case studies covering support foundations, scam/ATO triage, Zendesk macros and taxonomy, API support, and escalation management.
+4. [API Support Playbook](https://github.com/floragois/api-support-playbook/wiki) — API issue intake, evidence collection, escalation, and customer updates.
+5. [Operations Playbook Library](library/README.md) — CS Ops, account management, crypto operations, KYC/fraud, and customer macros.
+6. [Crypto & Global Fintech Events 2027](projects/BDM-2027-Crypto-Fintech-Events.md) — crypto-focused business development planning and event follow-up.
+7. [Project case studies](projects/README.md) — the complete index of relevant projects.
 
 ## Evidence and privacy
-The portfolio labels historical experience separately from fictional scenarios and proposed workflows. “Founding-stage” refers to my early operator roles; I was not a company founder. Historical metrics are anonymized. No real customer, bank, partner contact, transaction identifier, private email, or confidential source document is published. Slack/Jira and Amplitude appear only as proposed/demo tooling unless specifically identified as historical.
+
+The playbooks use fictional scenarios and synthetic records. They do not describe confidential company procedures or real customer cases. Historical metrics are anonymized and included only where labeled as past experience. No customer identifiers, wallet addresses, bank contacts, private emails, or credentials are published. Proposed tools and workflow integrations are clearly identified as prototypes or examples.
 
 ## Languages
+
 Portuguese (native) · English (fluent) · Spanish (fluent/C1)
