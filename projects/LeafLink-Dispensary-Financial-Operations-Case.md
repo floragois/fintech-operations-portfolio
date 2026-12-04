@@ -43,7 +43,7 @@ LeafLink describes its wholesale marketplace as connecting licensed brands and r
 **5. Close the loop.** Confirm resolution with the customer, record the cause and outcome, reconcile the order/payment record if applicable, and tag recurring friction for trend review.
 
 ## Customer message example
-“Thanks for flagging this. I understand the timing matters for your operation. I’m checking the payment reference and current processing status with the team that owns this payment flow. I’ll update you by [time agreed with the customer] even if the investigation is still open. Please don’t resend the payment until we confirm whether it is pending, returned, or completed.”
+“Thanks for flagging this. I understand the timing matters for your operation. I’m checking the payment reference and current processing status with the team that owns this payment flow. I’ll update you by at the next agreed check-in even if the investigation is still open. Please don’t resend the payment until we confirm whether it is pending, returned, or completed.”
 
 ## Account-management follow-through
 - Map the customer’s order-to-cash workflow: order placed → fulfillment/delivery → invoice or terms → payment initiation → posting/reconciliation.
