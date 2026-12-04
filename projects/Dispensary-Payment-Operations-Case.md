@@ -32,7 +32,7 @@ After the issue is addressed, I would confirm the customer can reconcile the tra
 ## Why this fits my background
 My experience spans fintech customer operations, cross-border payments, KYC/fraud operations, and institutional account management. I have worked with time-sensitive payment issues and cross-functional escalations; here I would bring evidence-based triage, ownership, clear communication, and follow-through. I would be new to this specific financial-services segment, so I would learn the company’s approved products, provider boundaries, licensing requirements, and escalation rules before advising customers.
 
-## Interview discussion prompts
+##  discussion prompts
 - Where do customers experience the most friction today: onboarding, deposits, outgoing payments, fee clarity, or reconciliation?
 - Which team owns provider investigations, and how does Account Management keep one clear line of communication with the customer?
 - What information is safe and necessary at first handoff, and what belongs only in restricted systems?
